@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tecnológico de Monterrey</title>
+
+
+<style>
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+
+body{
+
+    background:#DDE5F2; /* Fondo pastel gris azulado */
+    color:#222;
+
+}
+
+
+
+/* MENU */
+
+
+nav{
+
+    background:#001F3F; /* Azul profundo TEC */
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    color:white;
+
+}
+
+
+nav h2{
+
+    font-size:30px;
+
+}
+
+
+nav a{
+
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-weight:bold;
+
+}
+
+
+nav a:hover{
+
+    color:#00AEEF;
+
+}
+
+
+
+/* PORTADA */
+
+
+.hero{
+
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:70px;
+
+}
+
+
+.hero-text{
+
+    width:55%;
+
+}
+
+
+.hero-text h1{
+
+    color:#001F3F;
+    font-size:45px;
+
+}
+
+
+.hero-text p{
+
+    margin-top:20px;
+    font-size:20px;
+    line-height:1.6;
+
+}
+
+
+.logo{
+
+    width:230px;
+
+}
+
+
+
+/* BOTON */
+
+
+.btn{
+
+    display:inline-block;
+    margin-top:25px;
+    background:#00AEEF;
+    color:white;
+    padding:15px 35px;
+    border-radius:30px;
+    text-decoration:none;
+
+}
+
+
+.btn:hover{
+
+    background:#001F3F;
+
+}
+
+
+
+/* CONTENIDO */
+
+
+.contenedor{
+
+    width:85%;
+    margin:auto;
+
+}
+
+
+.titulo{
+
+    text-align:center;
+    color:#001F3F;
+    margin:50px;
+    font-size:36px;
+
+}
+
+
+
+/* TARJETAS */
+
+
+.cards{
+
+    display:flex;
+    gap:25px;
+    justify-content:center;
+    flex-wrap:wrap;
+
+}
+
+
+.card{
+
+    background:white;
+    width:30%;
+    min-width:280px;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0px 5px 15px #999;
+
+}
+
+
+.card h3{
+
+    color:#001F3F;
+    margin-bottom:15px;
+
+}
+
+
+.card p{
+
+    line-height:1.5;
+
+}
+
+
+
+/* SECCION DESTACADA */
+
+
+.info{
+
+    margin-top:60px;
+    background:#001F3F;
+    color:white;
+    padding:60px;
+    text-align:center;
+
+}
+
+
+.info h2{
+
+    color:#00AEEF;
+    font-size:35px;
+    margin-bottom:20px;
+
+}
+
+
+.info p{
+
+    font-size:18px;
+    line-height:1.6;
+
+}
+
+
+
+/* LISTAS */
+
+
+.lista{
+
+    background:white;
+    margin-top:50px;
+    padding:40px;
+    border-radius:20px;
+
+}
+
+
+.lista h2{
+
+    color:#001F3F;
+    margin-bottom:20px;
+
+}
+
+
+.lista li{
+
+    margin:15px;
+    font-size:18px;
+
+}
+
+
+
+/* FOOTER */
+
+
+footer{
+
+    background:#00152B;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+
+}
+
+
+</style>
+
+
+</head>
+
+
+
+<body>
+
+
+
+<nav>
+
+
+<h2>TEC</h2>
+
+
+<div>
+
+
+</div>
+
+
+</nav>
+
+
+
+
+
+<section class="hero">
+
+
+
+<div class="hero-text">
+
+
+<h1>
+Tecnológico de Monterrey
+</h1>
+
+
+<p>
+
+El Tecnológico de Monterrey es una de las universidades privadas
+más reconocidas de México. Se caracteriza por su innovación,
+emprendimiento, investigación y formación de líderes capaces de
+transformar la sociedad.
+
+</p>
+
+
+
+<a class="btn" href="https://tec.mx" target="_blank">
+
+Conoce más
+
+</a>
+
+
+</div>
+
+
+
+
+<div>
+
+
+<img class="logo"
+src="https://i.postimg.cc/5t1F6LmJ/images.jpg">
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+<div class="contenedor">
+
+
+<h2 class="titulo">
+
+¿Por qué estudiar en el TEC?
+
+</h2>
+
+
+
+<div class="cards">
+
+
+
+
+<div class="card">
+
+
+<h3>
+Innovación educativa
+</h3>
+
+
+<p>
+
+El TEC utiliza modelos educativos modernos basados en proyectos,
+tecnología y aprendizaje práctico para preparar estudiantes ante
+los retos actuales.
+
+</p>
+
+
+</div>
+
+
+
+
+<div class="card">
+
+
+<h3>
+Emprendimiento
+</h3>
+
+
+<p>
+
+Cuenta con programas que impulsan la creación de empresas,
+desarrollo de ideas y soluciones innovadoras para diferentes
+problemas sociales.
+
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="card">
+
+
+<h3>
+Reconocimiento internacional
+</h3>
+
+
+<p>
+
+Mantiene colaboraciones con universidades extranjeras y ofrece
+oportunidades de intercambio académico para sus estudiantes.
+
+</p>
+
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+<section class="info">
+
+
+<h2>
+Campus del Tecnológico de Monterrey
+</h2>
+
+
+<p>
+
+El TEC cuenta con campus en diferentes ciudades de México,
+siendo el Campus Monterrey uno de los más importantes. Sus
+instalaciones incluyen laboratorios, centros de investigación,
+espacios deportivos y áreas de innovación.
+
+</p>
+
+
+</section>
+
+
+
+
+
+
+
+
+<div class="contenedor">
+
+
+
+<section class="lista">
+
+
+<h2>
+Oferta académica
+</h2>
+
+
+
+<ul>
+
+
+<li>Ingenierías y tecnología.</li>
+
+<li>Negocios y emprendimiento.</li>
+
+<li>Medicina y ciencias de la salud.</li>
+
+<li>Arquitectura y diseño.</li>
+
+<li>Ciencias sociales y humanidades.</li>
+
+<li>Programas de posgrado y especialización.</li>
+
+
+</ul>
+
+
+</section>
+
+
+
+
+
+<section class="lista">
+
+
+<h2>
+Vida estudiantil
+</h2>
+
+
+
+<ul>
+
+
+<li>Equipos deportivos representativos.</li>
+
+<li>Actividades culturales y artísticas.</li>
+
+<li>Clubes estudiantiles.</li>
+
+<li>Programas de liderazgo.</li>
+
+<li>Proyectos de impacto social.</li>
+
+
+</ul>
+
+
+</section>
+
+
+
+
+
+
+
+<section class="lista">
+
+
+<h2>
+Datos importantes
+</h2>
+
+
+
+<ul>
+
+
+<li>Fue fundado en 1943 en Monterrey, Nuevo León.</li>
+
+<li>Es reconocido por su enfoque en innovación y liderazgo.</li>
+
+<li>Cuenta con presencia en varias ciudades de México.</li>
+
+<li>Promueve la investigación y el desarrollo tecnológico.</li>
+
+
+</ul>
+
+
+</section>
+
+
+
+</div>
+
+
+
+
+
+
+<footer>
+
+
+<p>
+
+Tecnológico de Monterrey
+
+</p>
+
+
+<p>
+
+"Formando líderes con espíritu emprendedor"
+
+</p>
+
+
+</footer>
+
+
+
+
+</body>
+
+</html>
